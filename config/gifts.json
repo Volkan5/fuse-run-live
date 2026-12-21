@@ -1,0 +1,24 @@
+{
+  "username": "",
+  "port": 8787,
+  "likeGoalStep": 1000,
+  "likeGoalBonusSec": 5,
+  "gifts": [
+    { "name": "Rose",         "icon": "🌹", "diamonds": 1,     "action": "slap",      "show": true },
+    { "name": "Finger Heart", "icon": "💖", "diamonds": 5,     "action": "time",      "show": true },
+    { "name": "Doughnut",     "icon": "🍩", "diamonds": 30,    "action": "down1",     "show": true },
+    { "name": "Confetti",     "icon": "🎊", "diamonds": 100,   "action": "stopReset", "show": true },
+    { "name": "Hand Hearts",  "icon": "💞", "diamonds": 100,   "action": "up1",       "show": true },
+    { "name": "Money Gun",    "icon": "💸", "diamonds": 500,   "action": "up5",       "show": true },
+    { "name": "Galaxy",       "icon": "🌌", "diamonds": 1000,  "action": "down5",     "show": true },
+    { "name": "Lion",         "icon": "🦁", "diamonds": 29999, "action": "reset",     "show": true }
+  ],
+  "diamondTiers": [
+    { "min": 1,    "max": 9,       "action": "slap" },
+    { "min": 10,   "max": 99,      "action": "down1" },
+    { "min": 100,  "max": 499,     "action": "up1" },
+    { "min": 500,  "max": 999,     "action": "up5" },
+    { "min": 1000, "max": 4999,    "action": "down5" },
+    { "min": 5000, "max": 9999999, "action": "reset" }
+  ]
+}
